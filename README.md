@@ -2,7 +2,6 @@
 Manual testing of the SauceDemo e-commerce web application to validate core functionalities, user workflows, UI behavior and checkout process.
 
 # Application Under Test
-- Website: https://www.saucedemo.com/
 - Application: SauceDemo
 - Testing Type: Manual Testing
 
